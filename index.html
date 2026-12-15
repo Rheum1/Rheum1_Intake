@@ -709,6 +709,37 @@ section[id] {
       transform: translateY(-2px);
       box-shadow: 0 4px 12px rgba(76, 117, 158, 0.5);
     }
+
+    /* ============================================
+       FEATURED AUTOMMUNE DOOR (above condition grid)
+       ============================================ */
+    .door-grid-single {
+      display: flex;
+      justify-content: center;
+      padding-top: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .door-grid-single .door-link {
+      background: linear-gradient(135deg, #f0f7ff 0%, #e8f0fe 100%);
+      border: 2px solid var(--primary-light);
+      border-radius: 12px;
+      padding: 1.25rem 2.5rem;
+      box-shadow: 0 4px 12px rgba(76, 117, 158, 0.12);
+      transition: all 0.3s ease;
+    }
+
+    .door-grid-single .door-link:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(76, 117, 158, 0.25);
+      border-color: var(--primary);
+    }
+
+    .door-grid-single .door-label {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--secondary);
+    }
   </style>
 </head>
 <body>
@@ -944,13 +975,16 @@ The program is designed to support — not replace — clinical judgment, offeri
   <p>Click on any door below to enter our educational resource room for that condition:</p>
   
   
-     <div class="door-grid">
+     <div class="door-grid-single">
     <a href="Rooms/autoimmune.html" class="door-link">
       <div class="door" style="background-image: url('assets/img/door-closed.png');"
            onmouseover="this.style.backgroundImage='url(\'assets/img/door-open.png\')'"
            onmouseout="this.style.backgroundImage='url(\'assets/img/door-closed.png\')'"></div>
       <div class="door-label">Autoimmune</div>
     </a>
+  </div>
+
+  <div class="door-grid">
     <a href="Rooms/fibromyalgia.html" class="door-link">
       <div class="door" style="background-image: url('assets/img/door-closed.png');"
            onmouseover="this.style.backgroundImage='url(\'assets/img/door-open.png\')'"
@@ -1070,6 +1104,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
   
 </script>
+
+</body>
+</html>
 
 </body>
 </html>
