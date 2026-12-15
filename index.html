@@ -681,13 +681,33 @@ section[id] {
       background: #000;
     }
 
-    .video-wrapper iframe {
+ .video-wrapper iframe {
       position: absolute;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
       border: 0;
+    }
+
+    /* ============================================
+       NAV - HIGHLIGHTED ASSESSMENT BUTTON
+       ============================================ */
+    nav a.nav-assessment {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: white;
+      padding: 0.65rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(76, 117, 158, 0.35);
+      transition: all 0.3s ease;
+    }
+
+    nav a.nav-assessment:hover {
+      background: linear-gradient(135deg, var(--primary-light), var(--primary));
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(76, 117, 158, 0.5);
     }
   </style>
 </head>
@@ -702,7 +722,7 @@ section[id] {
 <nav>
   <ul>
     <li><a href="#about">About</a></li>
-    <li><a href="#assessment">Assessment</a></li>
+    <li><a href="#assessment" class="nav-assessment">Assessment</a></li>
     <li><a href="#consultation">Consultation</a></li>
     <li><a href="#process">Process</a></li>
     <li><a href="#faq">FAQ</a></li>
