@@ -1,1 +1,346 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autoimmune Resources | Rheum1</title>
+  <link rel="stylesheet" href="../css/styles.css">
+
+<style>
+    :root {
+      --primary: #4c759e;
+      --primary-light: #4d88cc;
+      --dark-link: #4c759e;
+        }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    body {
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    
+    nav {
+      background-color: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      gap: 1rem;
+    }
+    
+    nav li {
+      margin: 0;
+    }
+    
+    .nav-button {
+      display: inline-block;
+      padding: 0.8rem 1.5rem;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    
+    .nav-button:hover { 
+      background: var(--primary-light); 
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+    
+    .room-header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), #6a89cc;
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 4rem 1rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      border-radius: 8px;
+    }
+    
+    .room-title { 
+      font-size: 2.5rem; 
+      margin-bottom: 0.5rem; 
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    }
+    
+    .room-subtitle { 
+      font-size: 1.2rem; 
+      opacity: 0.9; 
+    }
+    
+    .resources-section {
+      margin: 3rem 0;
+    }
+    
+    .resources-section h2 {
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .resources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    
+    .resource-card {
+      background: white;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      border-left: 4px solid var(--primary);
+    }
+    
+    .resource-card:hover { 
+      transform: translateY(-5px); 
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+    
+    .resource-card h3 { 
+      color: var(--primary); 
+      margin-top: 0; 
+      margin-bottom: 1rem;
+    }
+    
+    .resource-card p {
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+    
+    .resource-link {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      transition: background 0.3s ease;
+    }
+    
+    .resource-link:hover { 
+      background: var(--dark-link); 
+    }
+    
+    .disease-info {
+      margin: 3rem 0;
+      background-color: #f8f9fa;
+      padding: 2rem;
+      border-radius: 8px;
+    }
+    
+    .disease-info h2 {
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .disease-info h3 {
+      color: var(--primary);
+      margin: 1.5rem 0 0.5rem;
+    }
+    
+    .disease-info ul {
+      margin-left: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .disease-info li {
+      margin-bottom: 0.5rem;
+    }
+    
+    .coming-soon {
+      text-align: center;
+      margin: 3rem 0;
+      padding: 2rem;
+      background-color: #d3d3d3;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    
+    .coming-soon h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+    
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      margin: 2rem auto;
+      max-width: 800px;
+      border-radius: 8px;
+      background: #000;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    
+    .back-button {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.8rem 1.5rem;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+    
+    .back-button:hover { 
+      background: var(--primary-light); 
+      transform: translateY(-2px);
+    }
+    
+    footer {
+      background-color: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem 0;
+      margin-top: 3rem;
+    }
+    
+    @media (max-width: 768px) {
+      .room-title { font-size: 2rem; }
+      .resources-grid {
+        grid-template-columns: 1fr;
+      }
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="../index.html" class="nav-button">Home</a></li>
+      <li><a href="../index.html#conditions" class="nav-button">All Conditions</a></li>
+      <li><a href="../index.html#survey" class="nav-button">Survey</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="room-header">
+      <h1 class="room-title">Autoimmune Resource Room</h1>
+      <p class="room-subtitle">Education and management strategies for autoimmune conditions</p>
+    </div>
+
+    <!-- Reputable Resources Section -->
+    <div class="resources-section">
+      <h2>Reputable Medical Resources</h2>
+      <div class="resources-grid">
+        <div class="resource-card">
+          <h3>American College of Rheumatology</h3>
+          <p>Professional guidelines and patient resources for autoimmune and inflammatory conditions.</p>
+          <a href="https://www.rheumatology.org/I-Am-A/Patient-Caregiver/Diseases-Conditions" target="_blank" class="resource-link">Visit Resource</a>
+        </div>
+        
+        <div class="resource-card">
+          <h3>National Institute of Arthritis and Musculoskeletal and Skin Diseases</h3>
+          <p>Federal research and patient education on autoimmune diseases from the NIH.</p>
+          <a href="https://www.niams.nih.gov/health-topics/autoimmune-diseases" target="_blank" class="resource-link">Visit Resource</a>
+        </div>
+        
+        <div class="resource-card">
+          <h3>Mayo Clinic</h3>
+          <p>Detailed medical information on autoimmune disease symptoms, causes, diagnosis, and treatment.</p>
+          <a href="https://www.mayoclinic.org/diseases-conditions/autoimmune-diseases/symptoms-causes/syc-20351310" target="_blank" class="resource-link">Visit Resource</a>
+        </div>
+        
+        <div class="resource-card">
+          <h3>Johns Hopkins Medicine</h3>
+          <p>Expert insights on autoimmune conditions from one of the world's leading medical centers.</p>
+          <a href="https://www.hopkinsmedicine.org/health/conditions-and-diseases/autoimmune-diseases" target="_blank" class="resource-link">Visit Resource</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Disease Information Section -->
+    <div class="disease-info">
+      <h2>Understanding Autoimmune Conditions</h2>
+      <p>Autoimmune diseases occur when the immune system mistakenly attacks the body's own healthy tissues. There are more than 80 types of autoimmune disorders, and many of them overlap in symptoms and treatment approaches. Rheumatologic autoimmune conditions — including lupus, rheumatoid arthritis, spondyloarthritis, scleroderma, and Sjogren's syndrome — are among the most common and can affect joints, skin, organs, and connective tissues throughout the body.</p>
+      
+      <h3>Key Features:</h3>
+      <ul>
+        <li>Chronic inflammation affecting joints, skin, organs, or connective tissue</li>
+        <li>Fatigue, low-grade fever, and generalized malaise</li>
+        <li>Symmetrical joint pain and stiffness, often worse in the morning</li>
+        <li>Skin rashes, photosensitivity, or changes in skin texture</li>
+        <li>Organ involvement that varies by condition (kidneys, lungs, heart, eyes)</li>
+        <li>Symptoms that flare and subside over time</li>
+      </ul>
+      
+      <h3>Common Treatment Approaches:</h3>
+      <ul>
+        <li>Nonsteroidal anti-inflammatory drugs (NSAIDs) for symptom relief</li>
+        <li>Disease-modifying antirheumatic drugs (DMARDs) such as methotrexate and hydroxychloroquine</li>
+        <li>Biologic therapies targeting specific immune pathways</li>
+        <li>Corticosteroids for short-term flare control</li>
+        <li>Immunosuppressants for severe or organ-threatening disease</li>
+        <li>Physical therapy and lifestyle modifications (exercise, stress management, sun protection)</li>
+      </ul>
+      
+      <h3>Explore Specific Conditions:</h3>
+      <p>Each autoimmune condition has its own dedicated resource room with condition-specific information and reputable resources. Return to the <a href="../index.html#conditions" style="color: var(--primary); font-weight: 600;">Conditions section</a> to explore Lupus, Rheumatoid Arthritis, Spondyloarthritis, Psoriasis, and more.</p>
+    </div>
+    
+    <!-- Coming Soon Section -->
+    <div class="coming-soon">
+      <h2>Coming Soon: RheumAir Talks with Doc Hunt</h2>
+      <p>Stay tuned for our upcoming video series featuring expert discussions on autoimmune disease management and treatment.</p>
+      <div class="video-placeholder"></div>
+    </div>
+    
+    <a href="../index.html#conditions" class="back-button">← Back to All Conditions</a>
+  </div>
+
+  <footer>
+    <p>© 2025 RheumOne. Educational use only.</p>
+  </footer>
+</body>
+</html>
